@@ -1,4 +1,4 @@
-const db = require('../config/db');
+const db = require('../config/conexion_db');
 
 class ImagenesController {
     // Subir o actualizar una imagen (como binario)

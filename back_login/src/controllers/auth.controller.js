@@ -1,4 +1,4 @@
-const db = require('../config/db');
+const db = require('../config/conexion_db');
 const bcrypt = require('bcrypt');
 
 class AuthController {
